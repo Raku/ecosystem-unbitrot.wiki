@@ -61,6 +61,8 @@ Welcome to the ecosystem-unbitrot wiki!
 | [TagLibC](https://modules.perl6.org/dist/TagLibC) | libtagc0-dev |
 | [Text::Markdown::Discount](https://modules.perl6.org/dist/Text::Markdown::Discount) | libmarkdown2-dev |
 | [TinyCC](https://modules.perl6.org/dist/TinyCC) | libtcc-dev |
+| [TXN](https://modules.perl6.org/dist/TXN) |  |
+| [TXN::Parser](https://modules.perl6.org/dist/TXN::Parser) |  |
 
 
 As one command:
