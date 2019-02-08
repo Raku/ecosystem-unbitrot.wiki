@@ -39,7 +39,7 @@ Welcome to the ecosystem-unbitrot wiki!
 | [JavaScript::SpiderMonkey](https://modules.perl6.org/dist/JavaScript::SpiderMonkey) |  |
 | [Jupyter::Kernel](https://modules.perl6.org/dist/Jupyter::Kernel) | libzmq3-dev python-jupyter-core python3-jupyter-core |
 | [LMDB](https://modules.perl6.org/dist/LMDB) | liblmdb-dev |
-| [LibCurl](https://modules.perl6.org/dist/LibCurl) | libcurl4 |
+| [LibCurl](https://modules.perl6.org/dist/LibCurl) | libcurl4-openssl-dev |
 | [LibGit2](https://modules.perl6.org/dist/LibGit2) | libgit2-dev |
 | [LibYAML](https://modules.perl6.org/dist/LibYAML) | libyaml-dev |
 | [MagickWand](https://modules.perl6.org/dist/MagickWand) | libmagickwand-dev |
