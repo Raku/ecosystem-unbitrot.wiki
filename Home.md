@@ -1,7 +1,7 @@
 Welcome to the ecosystem-unbitrot wiki!
 
 
-## Table of modules with native deps
+## Table of modules with native or other deps
 | Module | Debian package |
 |--|--|
 | [AI::FANN](https://modules.perl6.org/dist/AI::FANN) | libfann-dev |
