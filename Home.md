@@ -30,7 +30,7 @@ Welcome to the ecosystem-unbitrot wiki!
 | [GLFW](https://modules.perl6.org/dist/GLFW) | libglfw3 |
 | [Games::BubbleBreaker](https://modules.perl6.org/dist/Games::BubbleBreaker) | libsdl1.2-dev |
 | [Gumbo](https://modules.perl6.org/dist/Gumbo) | libgumbo-dev |
-| [HTML::Canvas](https://modules.perl6.org/dist/HTML::Canvas) | fonts-dejavu-core |
+| [HTML::Canvas](https://modules.perl6.org/dist/HTML::Canvas) | fonts-liberation |
 | [IUP](https://modules.perl6.org/dist/IUP) |  |
 | [Image::Libexif](https://modules.perl6.org/dist/Image::Libexif) | libexif12 |
 | [Image::QRCode](https://modules.perl6.org/dist/Image::QRCode) | libqrencode3 |
