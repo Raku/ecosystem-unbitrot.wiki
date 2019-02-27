@@ -27,6 +27,7 @@ Welcome to the ecosystem-unbitrot wiki!
 | [Font::FreeType](https://modules.perl6.org/dist/Font::FreeType) | libfreetype6 |
 | [GD](https://modules.perl6.org/dist/GD) | libgd-dev |
 | [GDBM](https://modules.perl6.org/dist/GDBM) | libgdbm-dev |
+| [GTK::V3](https://modules.perl6.org/dist/GTK::V3) | libgtk-3-dev |
 | [GLFW](https://modules.perl6.org/dist/GLFW) | libglfw3 |
 | [Games::BubbleBreaker](https://modules.perl6.org/dist/Games::BubbleBreaker) | libsdl1.2-dev |
 | [Gumbo](https://modules.perl6.org/dist/Gumbo) | libgumbo-dev |
@@ -69,5 +70,5 @@ Welcome to the ecosystem-unbitrot wiki!
 
 As one command:
 ```
-apt install libfann-dev libimage-magick-perl libarchive13 libarchive13 libmp3lame0 libshout3 libogg-dev libvorbis-dev libcairo2-dev libcmark0 libbrotli-dev libsnappy-dev libodbc1 libodbc1 libusb-dev libnotmuch-dev libfreetype6 libgd-dev libgdbm-dev libglfw3 libsdl1.2-dev libgumbo-dev libexif12 libqrencode3 libgd-dev libimlib2-dev libperl-dev python-jupyter-core python3-jupyter-core liblmdb-dev libcurl4 libgit2-dev libyaml-dev libmagickwand-dev libprimesieve-dev libmsgpack-dev libcurl4-openssl-dev libidn11-dev libidn2-dev libzmq3-dev libopencv-dev g++ libreadline7 libsdl1.2-dev libsdl-mixer1.2-dev libsdl-image1.2-dev libssh-dev libssl-dev libtcc-dev golang-toml-dev libtagc0-dev libmarkdown2-dev libtcc-dev libnotify4 jre-default fonts-dejavu-core
+apt install libfann-dev libimage-magick-perl libarchive13 libarchive13 libmp3lame0 libshout3 libogg-dev libvorbis-dev libcairo2-dev libcmark0 libbrotli-dev libsnappy-dev libodbc1 libodbc1 libusb-dev libnotmuch-dev libfreetype6 libgd-dev libgdbm-dev libglfw3 libsdl1.2-dev libgumbo-dev libexif12 libqrencode3 libgd-dev libimlib2-dev libperl-dev python-jupyter-core python3-jupyter-core liblmdb-dev libcurl4 libgit2-dev libyaml-dev libmagickwand-dev libprimesieve-dev libmsgpack-dev libcurl4-openssl-dev libidn11-dev libidn2-dev libzmq3-dev libopencv-dev g++ libreadline7 libsdl1.2-dev libsdl-mixer1.2-dev libsdl-image1.2-dev libssh-dev libssl-dev libtcc-dev golang-toml-dev libtagc0-dev libmarkdown2-dev libtcc-dev libnotify4 jre-default fonts-dejavu-core libgtk-3-dev
 ```
