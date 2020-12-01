@@ -43,6 +43,8 @@ Welcome to the ecosystem-unbitrot wiki!
 | [LMDB](https://modules.perl6.org/dist/LMDB) | liblmdb-dev |
 | [LibCurl](https://modules.perl6.org/dist/LibCurl) | libcurl4-openssl-dev |
 | [LibGit2](https://modules.perl6.org/dist/LibGit2) | libgit2-dev |
+| [LibXML](https://modules.perl6.org/dist/LibXML) | libxml2-dev |
+| [LibXSLT](https://modules.perl6.org/dist/LibXSLT) | libxslt-dev |
 | [LibYAML](https://modules.perl6.org/dist/LibYAML) | libyaml-dev |
 | [MagickWand](https://modules.perl6.org/dist/MagickWand) | libmagickwand-dev |
 | [Math::Primesieve](https://modules.perl6.org/dist/Math::Primesieve) | libprimesieve-dev |
